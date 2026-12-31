@@ -5,6 +5,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-22D3EE.svg)](LICENSE)
 
 **Live Interactive Control Room & Red-Team Sandbox:** https://jokerzeng.github.io/veriops-futureagi-agent/  
+**Interactive Pitch Deck (Slides):** https://jokerzeng.github.io/veriops-futureagi-agent/slides.html  
 **Repository:** https://github.com/JokerZeng/veriops-futureagi-agent
 
 ---
